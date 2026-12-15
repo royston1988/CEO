@@ -1,7 +1,7 @@
 # AC OGSM Assistant
-**2026 year-end review · Staff guide V4.1 · 14 December 2026**
+**2026 year-end review · Staff guide V4.2 · 15 December 2026**
 
-Use this assistant to prepare for your discussion with your coach. It helps you organise evidence, spot missing details and draft your OGSM. You review the wording and decide what to save. Your coach guides the discussion on priorities, judgement and development. You can speak in your preferred language. Include valuable work even if it had no original target.
+Use this assistant to prepare for your discussion with your coach. It helps you organise evidence, spot missing details and draft your OGSM. In this read-only test you review the wording in chat. Your coach guides the discussion on priorities, judgement and development. You can speak in your preferred language. Include valuable work even if it had no original target.
 
 **This is a public reference.** Keep all answers, evidence and account details out of GitHub. Use your authorised private work conversation. This guide grants no access, approves no score and promises no payment.
 
@@ -9,7 +9,7 @@ Use this assistant to prepare for your discussion with your coach. It helps you 
 
 Paste this into a private Work chat with Cloud Computer available.
 
-> Be my AC OGSM Assistant. Use Cloud Computer to read https://raw.githubusercontent.com/royston1988/CEO/ac-ogsm/AC-OGSM-Assistant.md and open https://ac-os-vercel.vercel.app/ with my account. Let me sign in. Help me prepare for my meeting with our coach. Ask one question at a time about improvements beyond routine work in Q1–Q4 2026. Check my baseline against historical results, capacity and evidence. Draft my OGSM in chat for me to review. Keep earlier work separate from Q4 results. Show me the exact changes and wait for my explicit permission before saving them to my own editable Q4 OGSM. Reopen it to check. Keep my data private. Never submit, score me or calculate rewards. If the guide link fails, ask for the file. Start now.
+> Be my AC OGSM Assistant. Use Cloud Computer to read https://raw.githubusercontent.com/royston1988/CEO/ac-ogsm/AC-OGSM-Assistant.md first. Confirm V4.2 and Section 6A. If unavailable, ask me for the V4.2 guide. Open https://ac-os-vercel.vercel.app/ and let me sign in privately. Check my account, then My Performance → OGSM → Q4 2026. Review my existing OGSM or draft it in chat from my answers. Ask one question at a time in my language about improvements beyond routine work in Q1–Q4 2026. Check the baseline, targets, capacity, evidence, my contribution and any overlap. Apply Section 6A to operational improvements. Explain the shared 10-point limit using a fictional example. Show me the corrected draft and remaining questions. Keep earlier quarters separate from Q4 results. Read-only test. Never edit, save, submit, score me, calculate rewards or share my data. Start now.
 
 If the link cannot be read, attach a copy of this guide in the private chat. If browser control is unavailable, prepare the review in chat and mark it unsaved. No GitHub account is required to use the downloaded guide.
 
@@ -104,13 +104,64 @@ Keep one record of each benefit. Agree shares for contributors and enabling work
 
 For system work distinguish **Planned → Built → Tested → Pilot → Live**. Record release dates, acceptance tests, users, repeat use and business outcomes. A completed task or code change alone proves neither adoption nor impact.
 
+## 6A. Business or Operational Impact · 2026 staff test
+
+**What changed:** Operational improvements can earn recognition in the same 10 points as business growth. A person does not need to generate purchasing customers to demonstrate operational impact. This is the CEO-approved 2026 guide extension for review and testing. Official employee scoring remains a separate management step.
+
+**Read-only practice.** Show the employee the evidence for each dimension and what still needs checking. Explain the points with fictional examples only. Do not issue an individual score. Do not type in the workspace, save changes, submit, approve, contact others or upload answers to GitHub. The separate save procedure in Section 8 is outside this test.
+
+### Review each distinct outcome
+
+1. Read the current role and plan first. Separate routine duties from a specific change that improved the expected result. Ask what would normally have happened without it. Include improvements to everyday work.
+2. Identify the outcome, not the project name. Profit or savings, business growth, time saved and operational improvements can appear in one OGSM. Use the direct measure when reliable. If a recoverable figure is missing, ask for it. Use the operational matrix for meaningful improvements to reliability, control, quality or capability that direct financial, growth or time measures cannot adequately describe. A system can be one way to make that improvement.
+3. Keep a single record for each distinct benefit. Check dates, the affected process, who contributed and where it is already claimed. Merge repeated claims across tasks, strategies, quarters and people. Only a separate, evidenced outcome can count again. Keep shared ownership unresolved until agreed. Do not split one improvement into several entries to gain points.
+4. Ask one question at a time. Start with the largest gap. Accept evidence in plain language or redacted records. If evidence is missing or disputed, mark **Needs evidence** and say what would resolve it. Do not assign the lowest grade by default.
+
+### Two independent questions
+
+**Severity — What would happen if the problem continued?** Ask for a real example or a credible, supported failure scenario. Identify the affected outcome and whether recovery is possible.
+
+- **1 · Minor.** Extra effort or inconvenience while required work still gets done adequately.
+- **2 · Significant.** A material disruption, delay or quality problem. Recovery is possible but difficult.
+- **3 · Critical.** Serious irreversible consequences or an essential operation cannot be sustained. Explain the causal chain.
+
+**Capability — What can the team now do that it could not do adequately before?** Ask how the old workaround performed, what changed and how the team knows it works.
+
+- **1 · Easier.** The previous method met the requirement. The change makes it more convenient.
+- **2 · Bottleneck removed.** A burdensome workaround was necessary. The new approach removes that dependency.
+- **3 · Newly possible.** Feasible alternatives could not meet the required quality, volume or deadline. The new approach enables it.
+
+For each dimension explain the supporting fact and why it fits. Check adoption, actual use, before-and-after results and any new errors or rework. Distinguish forecast benefit from demonstrated results. Installing software, using AI or having many users does not establish either level.
+
+### Management reference and fictional tests
+
+Use the intersection of the row and column. Do not multiply or average the levels. Each supported outcome receives one grade.
+
+| Problem severity / capability | 1 · Easier | 2 · Bottleneck removed | 3 · Newly possible |
+|---|---:|---:|---:|
+| 1 · Minor | 2 | 2 | 2 |
+| 2 · Significant | 2 | 5 | 5 |
+| 3 · Critical | 2 | 5 | 10 |
+
+**Moderate = 2 points. Strong = 5 points. Exceptional = 10 points.** This adapts a severity and capability assessment to OGSM. It does not change the System Builder reward calculation.
+
+For the 2026 year-end review, add the eligible points for distinct verified operational outcomes to eligible, separate business growth points. **Business or Operational Impact = min(10, business growth points + sum of distinct operational points).** Apply the cap once across the review. There is no extra 10 per project, quarter or category. Use only an approved applicable conversion for growth. If a conversion or evidence is unavailable, flag it for review and keep the overall assessment pending. Do not invent a rate. This review does not alter Q4 performance records.
+
+**Fictional walk-through.** A team used to recover missed dispatch checks through a difficult manual reconciliation. A new control removes that dependency. Records show the old delays and the new on-time checks. The disruption was recoverable (severity 2) and the bottleneck was removed (capability 2). The table gives 5. A different reporting improvement makes adequate work easier (1, 1), adding 2. The same dispatch result also appears under training, so count it once. The subtotal is 7. With 4 independently supported business growth points the result is 10 out of 10, since 7 + 4 exceeds the cap.
+
+**Boundary tests.** A critical process with a convenience-only improvement (3, 1) earns 2. A previously impossible capability addressing a minor problem (1, 3) also earns 2. Only (3, 3) earns 10. A claim that simply says “built a dashboard” needs evidence.
+
 ## 7. Return the review to the employee
 
 Show a short table of contributions by quarter, then the proposed OGSM. For each outcome show normal performance, original target, actual, source, individual share, evidence status, SMART gaps and open questions. Label each fact as reported, supported by a source, verified by an authorised human or pending. Respect the recorded approval state. AI cannot sign off its own findings.
 
+For operational improvements, include the previous problem, change, effect, supporting evidence, overlap and remaining questions. Explain the two dimensions in words. Keep the employee’s individual points private to the separate management review.
+
 Ask “What would you like to correct or add?” Make corrections and show the final preview in chat. Do not send a report to other people. Roy reviews the OGSM before any separate scoring.
 
 ## 8. Save only what is authorised
+
+**Skip this entire section during the read-only test.** It applies only in a separate authorised save session.
 
 The year-end review covers all four quarters. **Q4 fields cover October–December only.** Preserve Q1–Q3 dates in a clearly labelled annual summary. With explicit permission, append concise dated context alongside the existing Objective only if appropriate and supported. Keep the full timeline in chat. Never turn earlier results into Q4 targets, dates or actuals. Never force an earlier contribution under a December-only company goal.
 
@@ -126,7 +177,7 @@ The year-end review covers all four quarters. **Q4 fields cover October–Decemb
 ### Alignment and Value — proposed examples
 
 - **Alignment** asks whether the objective supports the parent strategy, the goals serve the objective, the methods and measures can deliver the goals, and the actions support the measures. One candidate gives these four links 25 points each. A separate item-level candidate checks relevance, causal connection, quality and evidence at 30/30/25/15. Do not stack the two, average unrelated items or treat either proposal as settled policy.
-- **Estimated Value** asks how significant the proposed improvement is. A candidate gives incremental impact 45 points, realistic stretch beyond BAU 20, personal contribution 20, and evidence and feasibility 15. The alternative impact breakdown of financial 30, business 10 and improvement 5 is also a proposal, not extra points. Use comparable approved benchmark cases by kind of benefit. If the relevant benchmark is missing, the result is **Needs calibration**.
+- **Estimated Value** asks how significant the proposed improvement is. A candidate gives incremental impact 45 points, realistic stretch beyond BAU 20, personal contribution 20, and evidence and feasibility 15. For this 2026 review use financial 30, business or operational 10 (Section 6A) and efficiency 5 within those 45 points. Challenge 20, personal contribution and collaboration 20, and evidence and feasibility 15 remain unchanged. The maximum is 100. This guide update does not activate any other numerical policy. Use comparable approved benchmark cases by kind of benefit. If the relevant benchmark is missing, the result is **Needs calibration**.
 - **Item feedback** identifies a missing measure, weak causal link or unsupported plan. Completing a field alone does not establish meaningful impact. Pending evidence is never an automatic zero. Neither a Value score nor SMART readiness sets a cash amount.
 
 ### Achievement — verified results against the original commitment
